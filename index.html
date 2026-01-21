@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ahmad Ansari</title>
+    <link rel="shortcut icon" href="./ChatGPT Image Jan 15, 2026, 01_48_32 PM.png" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer">
+</head>
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+        
+    }
+    body{
+        background: linear-gradient(180deg, rgb(63, 0, 63), black, rgb(16, 0, 68));
+        
+    }
+    nav{
+        width: 100%;
+        height: 100px;
+        color: #ffff;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        border-radius: 0 0 5px 5px;
+        font-size: 20px;        
+        background: linear-gradient(90deg, #410061, rgb(14, 0, 104) , #410061);
+        background-size: 1000% 1000%;    
+        animation: flow 10s linear infinite;
+    }
+    @keyframes flow{
+        0%{background-position: 0% 50%;}
+        100%{background-position: 100% 50%;}
+
+    }
+    a{
+      text-decoration: none;
+      color: white;
+    }
+    li{
+        list-style: none;
+    }
+    ul{
+        display: flex;
+        column-gap: 60px;
+    }
+    img{
+        width: 300px;
+        height: 200px;
+         
+    }
+    .card1{
+        width: 380px;
+        height: 550px;
+        margin-left: 15px;
+        background-color: aqua;
+        border-radius: 20px;
+    }
+    .main{
+        display: flex;
+        flex-wrap: wrap;
+        column-gap: 30px;
+        row-gap: 30px;
+        
+
+    }
+    .card1{
+        width: 380px;
+        height: 550px;
+        margin-left: 80px;
+        border: none;
+        background: linear-gradient(135deg, purple, black);
+        color: white;
+        border-radius: 20px;
+        transition: 1s;
+    }
+    .card1:hover{
+        transform: scale(1.1);
+    }
+    button{
+        width: 200px;
+        height: 40px;
+        margin-left: 90px;
+        background: linear-gradient(135deg, black, purple);
+        color: #fff;
+        border: 2px solid black;
+        border-radius: 10px;
+        cursor: pointer;
+    }
+    .contact{
+        width: 500px;
+        height: 550px;
+        align-items: center;
+        margin-left: 550px;
+        background-color: transparent;
+        box-shadow: 1px 1px  40px 1px  white;
+    }
+    input{
+        width: 400px;
+        height: 60px;
+        margin-left: 40px;
+        margin-bottom: 20px;
+        margin-top: 20px;
+        padding-left: 10px;
+        border-radius: 10px;
+        background: linear-gradient(135deg, black, purple);
+        color: #fff;
+        border: none;
+    }
+    ::placeholder{
+        color: white;
+    }
+    
+     .footer {
+    background: linear-gradient(135deg, black, purple);
+    color: #fff;
+    padding: 40px 20px 20px;
+}
+
+.footer-top {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+}
+
+.footer-col h4 {
+    font-size: 14px;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.footer-col a {
+    display: block;
+    color: #ccc;
+    font-size: 13px;
+    margin-bottom: 8px;
+    text-decoration: none;
+}
+
+.footer-col a:hover {
+    color: #fff;
+}
+
+.footer-middle {
+    max-width: 1200px;
+    margin: 30px auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid #333;
+    padding-top: 20px;
+}
+
+.email-box {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.email-box input {
+    padding: 8px;
+    background: #111;
+    border: 1px solid #555;
+    color: #fff;
+}
+
+.email-box button {
+    background: #fff;
+    color: #000;
+    border: none;
+    padding: 8px 12px;
+    cursor: pointer;
+}
+
+.social-icons a {
+    margin-left: 12px;
+    color: #ccc;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.social-icons a:hover {
+    color: #fff;
+}
+
+.footer-bottom {
+    text-align: center;
+    font-size: 12px;
+    color: #aaa;
+    border-top: 1px solid #333;
+    padding-top: 15px;
+}
+
+.footer-bottom a {
+    color: #aaa;
+    text-decoration: none;
+}
+
+.footer-bottom a:hover {
+    color: #fff;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .footer-top {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-middle {
+        flex-direction: column;
+        gap: 15px;
+    }
+}
+</style>
+<body>
+    
+    <nav>
+        <img src="./ChatGPT Image Jan 15, 2026, 01_31_23 PM.png" alt="">
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#fragrance">Fragrance</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+        </ul>
+
+    </nav>
+    <!-- nav close -->
+     <br><br>
+     <div>
+        <img src="./ChatGPT Image Jan 15, 2026, 01_55_28 PM.png" alt="" style="width: 1520px; height: 900px; border-radius: 80px;">
+     </div>
+     <br><br><br><br><br>
+     <hr>
+     <br><br><br><br>
+     <h1 style="font-size: 90px; margin-left: 430px; color: #fff;" id="fragrance">OUR FRAGRANCE</h1>
+     <br><br><br><br>
+     <div class="main" >
+        <div class="card1">
+            <img src="https://saeedghani.pk/cdn/shop/files/haider100ml_300x.webp?v=1759672821" alt="" style="width: 100%; height: 320px; border-radius: 20px 20px 0 0;"> 
+            <br><br><br> 
+            <p style="font-size: 20px; padding-left: 130px;">HAIDER<br><br>
+Rs4,490 PKR*</p><br><br>
+<button>Buy Now</button>
+                
+        </div>
+         <div class="card1" >
+            <img src="https://saeedghani.pk/cdn/shop/files/ISHQ100ml_300x.jpg?v=1756815248" alt="" style="width: 100%; height: 320px; border-radius: 20px 20px 0 0;">
+            <br><br><br> 
+            <p style="font-size: 20px; padding-left: 130px;">ISHQ<br><br>
+Rs4,490 PKR*</p><br><br>
+<button>Buy Now</button> 
+
+        </div>
+         <div class="card1">
+            <img src="https://saeedghani.pk/cdn/shop/files/2.0_5b492189-7c66-46fa-a2d8-573a66f27aed_300x.webp?v=1765369344" alt="" style="width: 100%; height: 320px; border-radius: 20px 20px 0 0;"> 
+            <br><br><br> 
+            <p style="font-size: 20px; padding-left: 130px;">ISHQ SUMPHONYU<br><br>
+Rs4,490 PKR*</p><br><br>
+<button>Buy Now</button>
+
+        </div>
+         
+        
+     </div>
+     <!-- card close -->
+      <br><br><br><br><br><br>
+      <hr>
+      <h1 style="font-size: 90px; margin-left: 580px; color: #fff;" id="contact">Contact Us</h1>
+      <br><br><br><br>
+      <div class="contact" >
+        <form action="information">
+            <input type="text" placeholder="Your Name" required>
+            <input type="text" placeholder="Your Number" required>
+            <input type="email" placeholder="You Email" required>
+            <input type="text" placeholder="Your Message" required> 
+            <button type="submit" style="width: 410px; height: 60px; margin-left: 40px; background: linear-gradient(135deg, purple, black ); color: #fff; border: none;">Send</button>
+        </form>
+      </div>
+      <br><br><br><br><br>
+      <hr>
+      <footer class="footer">
+    <div class="footer-top">
+
+        <div class="footer-col">
+            <h4>About Sephora</h4>
+            <a href="#">About Sephora</a>
+            <a href="#">Careers</a>
+            <a href="#">Social Impact</a>
+            <a href="#">Affiliates</a>
+            <a href="#">Supply Chain</a>
+            <a href="#">Sitemap</a>
+        </div>
+
+        <div class="footer-col">
+            <h4>My Sephora</h4>
+            <a href="#">My Account</a>
+            <a href="#">Order Status</a>
+            <a href="#">Beauty Insider</a>
+            <a href="#">Rewards Bazaar</a>
+            <a href="#">Loves</a>
+            <a href="#">Flash Shipping</a>
+        </div>
+
+        <div class="footer-col">
+            <h4>Help & FAQs</h4>
+            <a href="#">Online Ordering</a>
+            <a href="#">Shipping</a>
+            <a href="#">Billing</a>
+            <a href="#">Returns</a>
+            <a href="#">International</a>
+            <a href="#">Customer Service</a>
+        </div>
+
+        <div class="footer-col">
+            <h4>Ways to Shop</h4>
+            <a href="#">Just Arrived</a>
+            <a href="#">Bestsellers</a>
+            <a href="#">Beauty Offers</a>
+            <a href="#">Gift Cards</a>
+            <a href="#">Store Locator</a>
+            <a href="#">Book a Reservation</a>
+        </div>
+
+    </div>
+
+    <div class="footer-middle">
+        <div class="email-box">
+            <span>Sign up for Emails</span>
+            <input type="email" placeholder="Email">
+            <button>→</button>
+        </div>
+
+        <div class="social-icons">
+            <a href=i class="fa-brands fa-square-facebook fa-bounce fa-2xl"></i></a>
+            <a href=i class="fa-brands fa-square-x-twitter fa-bounce fa-2xl"></i></a>
+            <a href=i class="fa-brands fa-square-instagram fa-bounce fa-2xl"></i></a>
+            
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>
+            © 2018 Sephora USA, Inc. All rights reserved.
+            <a href="#">Terms of Use</a> |
+            <a href="#">Privacy Policy</a>
+        </p>
+    </div>
+</footer>
+</body>
+</html>
